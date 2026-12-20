@@ -1,0 +1,61 @@
+question,option1,option2,option3,option4,answer,topic
+What is a robot?,Programmable machine,Living organism,Software tool,Database,Programmable machine,Robotics Basics
+Which component controls robot actions?,Controller,Sensor,Actuator,Frame,Controller,Robotics Basics
+Which part performs movement?,Sensor,Controller,Actuator,Power supply,Actuator,Robotics Basics
+Which detects environment?,Sensor,Motor,Controller,Battery,Sensor,Robotics Basics
+Which provides power?,Battery,Sensor,Controller,Actuator,Battery,Robotics Basics
+Which motor used in robots?,Servo motor,Induction motor,DC motor,Stepper motor,Servo motor,Actuators
+Which motor allows precise control?,Stepper motor,AC motor,Hydraulic motor,Pneumatic motor,Stepper motor,Actuators
+Which actuator uses air?,Hydraulic,Electric,Pneumatic,Thermal,Pneumatic,Actuators
+Which actuator uses fluid?,Electric,Pneumatic,Hydraulic,Thermal,Hydraulic,Actuators
+Which converts energy to motion?,Actuator,Sensor,Controller,Frame,Actuator,Actuators
+Which sensor measures distance?,Ultrasonic sensor,Temperature sensor,Light sensor,Pressure sensor,Ultrasonic sensor,Sensors
+Which sensor detects light?,Infrared sensor,Temperature sensor,Pressure sensor,Humidity sensor,Infrared sensor,Sensors
+Which sensor measures temperature?,Thermistor,Ultrasonic sensor,Infrared sensor,Proximity sensor,Thermistor,Sensors
+Which sensor detects objects?,Proximity sensor,Temperature sensor,Light sensor,Sound sensor,Proximity sensor,Sensors
+Which sensor detects motion?,PIR sensor,Pressure sensor,Temperature sensor,Light sensor,PIR sensor,Sensors
+Which algorithm used for path planning?,A*,Bubble sort,Linear search,Quick sort,A*,AI
+Which learning uses rewards?,Reinforcement learning,Supervised learning,Unsupervised learning,Clustering,Reinforcement learning,AI
+Which helps object recognition?,Computer vision,Database,System design,Networking,Computer vision,AI
+Which uses neural networks?,Deep learning,Sorting,Searching,Compiling,Deep learning,AI
+Which helps decision making?,AI,Database,Hardware,Networking,AI,AI
+Which part stores program?,Memory,Sensor,Actuator,Battery,Memory,Hardware
+Which processes instructions?,CPU,GPU,Sensor,Motor,CPU,Hardware
+Which microcontroller used?,Arduino,Printer,Monitor,Scanner,Arduino,Hardware
+Which board for robotics?,Raspberry Pi,Keyboard,Mouse,Speaker,Raspberry Pi,Hardware
+Which stores energy?,Battery,Sensor,Controller,Frame,Battery,Hardware
+Which system controls movement?,Control system,Power system,Frame system,Sensor system,Control system,Control
+Which uses feedback?,Closed loop,Open loop,Manual,None,Closed loop,Control
+Which has no feedback?,Closed loop,Open loop,Automatic,None,Open loop,Control
+Which stabilizes robot?,Controller,Sensor,Battery,Frame,Controller,Control
+Which adjusts output?,Feedback system,Power system,Frame system,None,Feedback system,Control
+Which defines robot motion?,Kinematics,Dynamics,Statics,Control,Kinematics,Kinematics
+Which studies forces?,Dynamics,Kinematics,Statics,Control,Dynamics,Kinematics
+Which studies position?,Kinematics,Dynamics,Statics,Control,Kinematics,Kinematics
+Which calculates velocity?,Kinematics,Dynamics,Statics,Control,Kinematics,Kinematics
+Which defines acceleration?,Dynamics,Kinematics,Statics,Control,Dynamics,Kinematics
+Which robot moves on wheels?,Mobile robot,Industrial robot,Humanoid robot,Drone,Mobile robot,Types
+Which robot looks human?,Humanoid robot,Industrial robot,Drone,Mobile robot,Humanoid robot,Types
+Which robot works in factories?,Industrial robot,Mobile robot,Drone,Humanoid robot,Industrial robot,Types
+Which robot flies?,Drone,Mobile robot,Industrial robot,Humanoid robot,Drone,Types
+Which robot explores space?,Rover,Drone,Industrial robot,Mobile robot,Rover,Types
+Which language used in robotics?,Python,HTML,CSS,SQL,Python,Programming
+Which used for microcontroller?,C,CSS,HTML,SQL,C,Programming
+Which controls hardware?,Embedded programming,Web programming,Database,None,Embedded programming,Programming
+Which handles AI tasks?,Python,C,Assembly,HTML,Python,Programming
+Which interacts with sensors?,Embedded code,Web code,Database,None,Embedded code,Programming
+Which communication used?,I2C,HTTP,FTP,SMTP,I2C,Communication
+Which protocol for devices?,SPI,HTML,CSS,SQL,SPI,Communication
+Which connects components?,Wires,Software,Database,Algorithm,Wires,Communication
+Which sends data wirelessly?,Bluetooth,USB,HDMI,VGA,Bluetooth,Communication
+Which connects internet?,WiFi,USB,HDMI,VGA,WiFi,Communication
+Which ensures safety?,Sensors,Actuators,Battery,Frame,Sensors,Safety
+Which avoids collision?,Obstacle detection,Charging system,None,Frame,Obstacle detection,Safety
+Which stops robot?,Emergency stop,Sensor,None,Frame,Emergency stop,Safety
+Which protects circuits?,Fuse,Wire,None,Battery,Fuse,Safety
+Which reduces overload?,Circuit breaker,Wire,None,Battery,Circuit breaker,Safety
+Which improves accuracy?,Calibration,Charging,None,Frame,Calibration,Performance
+Which increases efficiency?,Optimization,Charging,None,Frame,Optimization,Performance
+Which reduces error?,Feedback,None,Frame,Sensor,Feedback,Performance
+Which improves stability?,Control,None,Frame,Sensor,Control,Performance
+Which enhances precision?,Fine tuning,None,Frame,Sensor,Fine tuning,Performance

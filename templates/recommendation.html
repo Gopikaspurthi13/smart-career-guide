@@ -1,0 +1,59 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<div class="container">
+
+<h2 style="text-align:center;">🌱 Personalized Career Guidance</h2>
+
+<div class="section">
+<h3>⚠️ Areas to Improve</h3>
+<p>{{ weak }}</p>
+</div>
+
+<div class="section">
+<h3>🧠 Skills to Focus</h3>
+<ul>
+{% for s in skills %}
+<li>{{ s }}</li>
+{% endfor %}
+</ul>
+</div>
+
+<div class="section">
+<h3>📚 Recommended Courses</h3>
+<ul>
+{% for c in courses %}
+<li>{{ c }}</li>
+{% endfor %}
+</ul>
+</div>
+
+<div class="section">
+<h3>💡 Mini Projects</h3>
+<ul>
+{% for p in projects %}
+<li>{{ p }}</li>
+{% endfor %}
+</ul>
+</div>
+
+<div class="section">
+<h3>💼 Job Roles</h3>
+<ul>
+{% for j in jobs %}
+<li>{{ j }}</li>
+{% endfor %}
+</ul>
+</div>
+
+<div class="section">
+<h3>💰 Estimated Salary</h3>
+<p>{{ salary }}</p>
+</div>
+
+<div style="text-align:center;">
+<a href="/" style="text-decoration:none;">
+<button>🔄 Retry Quiz</button>
+</a>
+</div>
+
+</div>

@@ -1,0 +1,57 @@
+question,option1,option2,option3,option4,answer,topic
+Unit of force?,Newton,Joule,Watt,Pascal,Newton,Basics
+Unit of stress?,Pascal,Newton,Joule,Watt,Pascal,Mechanics
+Stress is?,Force/Area,Force×Distance,Mass×Velocity,Work/Time,Force/Area,Mechanics
+Strain is?,Change in length/original length,Force/Area,Work done,Velocity,None,Change in length/original length,Mechanics
+Hooke’s law states?,Stress proportional to strain,Force proportional to mass,Pressure proportional to volume,None,Stress proportional to strain,Mechanics
+Which material is strong in compression?,Concrete,Steel,Wood,Plastic,Concrete,Materials
+Which material is strong in tension?,Steel,Concrete,Brick,Sand,Steel,Materials
+Cement is used for?,Binding,Strengthening,Coloring,Heating,Binding,Materials
+Concrete is mixture of?,Cement sand aggregate water,Only cement,Sand and water,Aggregate only,Cement sand aggregate water,Materials
+Which test checks concrete workability?,Slump test,Compression test,Tension test,Impact test,Slump test,Materials
+Which test checks compressive strength?,Compression test,Tension test,Impact test,Bending test,Compression test,Materials
+Which test checks soil strength?,Shear test,Tension test,Compression test,None,Shear test,Geotechnical
+Which foundation is shallow?,Spread footing,Pile,Well,Deep,Spread footing,Geotechnical
+Which foundation is deep?,Pile foundation,Spread footing,Raft,None,Pile foundation,Geotechnical
+Which structure carries bending load?,Beam,Column,Slab,Wall,Beam,Structures
+Which structure carries axial load?,Column,Beam,Slab,Wall,Column,Structures
+Which structure distributes load?,Slab,Beam,Column,Wall,Slab,Structures
+Which load is permanent?,Dead load,Live load,Wind load,Seismic load,Dead load,Structures
+Which load is temporary?,Live load,Dead load,None,Static load,Live load,Structures
+Wind load is?,Dynamic load,Static load,Dead load,None,Dynamic load,Structures
+Which instrument measures angles?,Theodolite,Scale,Compass,Level,Theodolite,Surveying
+Which instrument measures elevation?,Level,Theodolite,Compass,Scale,Level,Surveying
+Chain surveying is used for?,Small areas,Large areas,Mountains,Water bodies,Small areas,Surveying
+Which is used for distance measurement?,Chain,Telescope,Compass,Level,Chain,Surveying
+Which structure holds water?,Dam,Bridge,Road,Building,Dam,Structures
+Which structure connects places?,Bridge,Dam,Road,Building,Bridge,Structures
+Which material is eco-friendly?,Bamboo,Plastic,Steel,Glass,Bamboo,Materials
+Which soil is best for foundation?,Hard soil,Sand,Clay,Silt,Hard soil,Geotechnical
+Clay soil has?,High cohesion,Low cohesion,None,None,High cohesion,Geotechnical
+Sand soil has?,Low cohesion,High cohesion,None,None,Low cohesion,Geotechnical
+Bearing capacity means?,Load soil can carry,Load building carries,Weight of structure,None,Load soil can carry,Geotechnical
+Retaining wall is used for?,Holding soil,Water storage,Load transfer,None,Holding soil,Structures
+Which is flexible pavement?,Bitumen road,Concrete road,Steel road,None,Bitumen road,Transportation
+Which is rigid pavement?,Concrete road,Bitumen road,Gravel road,None,Concrete road,Transportation
+Traffic signal controls?,Vehicles,Water,Air,People,Vehicles,Transportation
+Which is used in road construction?,Bitumen,Water,Air,None,Bitumen,Transportation
+Which test checks road strength?,CBR test,Slump test,Tension test,None,CBR test,Transportation
+Which structure supports roof?,Beam,Column,Slab,None,Beam,Structures
+Which structure spreads load?,Footing,Beam,Column,None,Footing,Structures
+Which is used for reinforcement?,Steel,Concrete,Wood,None,Steel,Materials
+Which property resists deformation?,Strength,Elasticity,Plasticity,None,Strength,Materials
+Which property returns shape?,Elasticity,Plasticity,Strength,None,Elasticity,Materials
+Which property causes permanent change?,Plasticity,Elasticity,Strength,None,Plasticity,Materials
+Which type of dam stores water?,Gravity dam,Arch dam,Embankment,None,Gravity dam,Structures
+Which dam is curved?,Arch dam,Gravity dam,None,None,Arch dam,Structures
+Which dam uses weight?,Gravity dam,Arch dam,None,None,Gravity dam,Structures
+Which process removes impurities from water?,Filtration,Heating,Cooling,None,Filtration,Environmental
+Which process kills bacteria?,Chlorination,Filtration,Boiling,None,Chlorination,Environmental
+Which system removes sewage?,Drainage system,Water supply,Electric,None,Drainage system,Environmental
+Which pipe carries water?,Water pipe,Gas pipe,Electric,None,Water pipe,Environmental
+Which unit measures area?,Square meter,Cubic meter,Meter,Liter,Square meter,Basics
+Which unit measures volume?,Cubic meter,Square meter,Meter,Liter,Cubic meter,Basics
+Which structure supports load?,Foundation,Roof,Wall,None,Foundation,Structures
+Which is used in bridges?,Steel,Plastic,Glass,None,Steel,Materials
+Which structure is vertical?,Column,Beam,Slab,None,Column,Structures
+Which structure is horizontal?,Beam,Column,Wall,None,Beam,Structures

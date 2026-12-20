@@ -1,0 +1,58 @@
+question,option1,option2,option3,option4,answer,topic
+What does a heat exchanger do?,Transfers heat between fluids,Separates mixtures,Stores chemicals,Controls pressure,Transfers heat between fluids,Thermodynamics
+Which law relates pressure and temperature?,Boyle’s law,Charles law,Gay-Lussac law,Avogadro law,Gay-Lussac law,Thermodynamics
+Which unit measures pressure?,Pascal,Joule,Watt,Meter,Pascal,Thermodynamics
+Which process occurs at constant temperature?,Isothermal,Adiabatic,Isobaric,Isochoric,Isothermal,Thermodynamics
+Which process has no heat transfer?,Isothermal,Adiabatic,Isobaric,Isochoric,Adiabatic,Thermodynamics
+What does a distillation column do?,Separates liquids by boiling point,Mixes chemicals,Cools gases,Compresses fluids,Separates liquids by boiling point,Separation
+Which separation uses membrane?,Filtration,Distillation,Membrane separation,Evaporation,Membrane separation,Separation
+Which process removes water from solution?,Drying,Filtration,Absorption,Distillation,Drying,Separation
+Which unit operation uses solvent?,Extraction,Filtration,Distillation,Crystallization,Extraction,Separation
+Which removes solids from liquid?,Filtration,Absorption,Distillation,Extraction,Filtration,Separation
+Which reactor operates continuously?,Batch reactor,CSTR,PFR,Closed vessel,CSTR,Reactions
+Which reactor has plug flow?,CSTR,Batch,PFR,Mixer,PFR,Reactions
+Which measures reaction rate?,Kinetics,Thermodynamics,Fluid mechanics,Heat transfer,Kinetics,Reactions
+Which factor affects reaction rate?,Temperature,Color,Shape,Size,Temperature,Reactions
+Which catalyst speeds reaction?,Positive catalyst,Negative catalyst,Inhibitor,Buffer,Positive catalyst,Reactions
+Which fluid property resists flow?,Density,Viscosity,Pressure,Temperature,Viscosity,Fluid Mechanics
+Which equation describes flow?,Bernoulli equation,Ohm law,Newton law,Hooke law,Bernoulli equation,Fluid Mechanics
+Which device measures flow?,Flow meter,Thermometer,Barometer,Hygrometer,Flow meter,Fluid Mechanics
+Which pump moves liquids?,Centrifugal pump,Compressor,Turbine,Blower,Centrifugal pump,Fluid Mechanics
+Which compresses gas?,Pump,Compressor,Turbine,Valve,Compressor,Fluid Mechanics
+Which transfer mode uses conduction?,Solid heat transfer,Radiation,Convection,Evaporation,Solid heat transfer,Heat Transfer
+Which transfer uses fluid motion?,Convection,Conduction,Radiation,None,Convection,Heat Transfer
+Which transfer uses waves?,Radiation,Conduction,Convection,None,Radiation,Heat Transfer
+Which material conducts heat best?,Copper,Wood,Plastic,Rubber,Copper,Heat Transfer
+Which reduces heat loss?,Insulation,Cooling,Heating,Boiling,Insulation,Heat Transfer
+Which law relates heat and temperature?,Fourier law,Boyle law,Ohm law,Hooke law,Fourier law,Heat Transfer
+Which device cools fluids?,Heat exchanger,Reactor,Separator,Boiler,Heat exchanger,Heat Transfer
+Which removes impurities?,Purification,Reaction,Heating,Mixing,Purification,Separation
+Which process forms crystals?,Crystallization,Filtration,Distillation,Extraction,Crystallization,Separation
+Which separates gas-liquid?,Absorption,Filtration,Distillation,Crystallization,Absorption,Separation
+Which unit stores chemicals?,Tank,Reactor,Column,Separator,Tank,Process
+Which mixes fluids?,Mixer,Separator,Reactor,Filter,Mixer,Process
+Which increases pressure?,Compressor,Valve,Heater,Cooler,Compressor,Process
+Which reduces pressure?,Valve,Compressor,Pump,Reactor,Valve,Process
+Which controls flow?,Valve,Pump,Compressor,Heater,Valve,Process
+Which converts energy?,Turbine,Pump,Valve,Filter,Turbine,Process
+Which device measures temperature?,Thermometer,Barometer,Flow meter,Hygrometer,Thermometer,Instrumentation
+Which measures pressure?,Manometer,Thermometer,Flow meter,Hygrometer,Manometer,Instrumentation
+Which measures flow rate?,Flow meter,Barometer,Thermometer,Manometer,Flow meter,Instrumentation
+Which measures humidity?,Hygrometer,Thermometer,Manometer,Flow meter,Hygrometer,Instrumentation
+Which measures level?,Level sensor,Thermometer,Barometer,Hygrometer,Level sensor,Instrumentation
+Which ensures safety?,Safety valve,Reactor,Column,Filter,Safety valve,Safety
+Which prevents explosion?,Relief valve,Heater,Cooler,Filter,Relief valve,Safety
+Which handles waste?,Treatment plant,Reactor,Column,Separator,Treatment plant,Environment
+Which removes pollutants?,Scrubber,Reactor,Heater,Cooler,Scrubber,Environment
+Which reduces emissions?,Catalytic converter,Heater,Filter,Pump,Catalytic converter,Environment
+Which converts crude oil?,Refinery,Boiler,Reactor,Separator,Refinery,Industry
+Which produces ammonia?,Haber process,Contact process,Cracking,Polymerization,Haber process,Industry
+Which produces sulfuric acid?,Contact process,Haber process,Cracking,Distillation,Contact process,Industry
+Which breaks hydrocarbons?,Cracking,Polymerization,Distillation,Filtration,Cracking,Industry
+Which forms polymers?,Polymerization,Cracking,Distillation,Filtration,Polymerization,Industry
+Which removes salt from water?,Desalination,Filtration,Distillation,Crystallization,Desalination,Environment
+Which treats wastewater?,Treatment plant,Reactor,Separator,Column,Treatment plant,Environment
+Which removes solids from gas?,Cyclone separator,Reactor,Heater,Cooler,Cyclone separator,Separation
+Which separates particles?,Centrifuge,Reactor,Heater,Filter,Centrifuge,Separation
+Which increases temperature?,Heater,Cooler,Compressor,Valve,Heater,Process
+Which decreases temperature?,Cooler,Heater,Compressor,Valve,Cooler,Process

@@ -1,0 +1,61 @@
+question,option1,option2,option3,option4,answer,topic
+Which model is used for classification tasks?,Logistic Regression,K-Means,Apriori,PCA,Logistic Regression,ML
+Which model is used for clustering?,K-Means,Linear Regression,Decision Tree,Naive Bayes,K-Means,ML
+Which algorithm builds decision trees?,ID3,KNN,SVM,Apriori,ID3,ML
+Which algorithm is instance-based?,KNN,SVM,Naive Bayes,Linear Regression,KNN,ML
+Which algorithm uses hyperplane?,SVM,KNN,Naive Bayes,Decision Tree,SVM,ML
+Which metric evaluates classification?,Accuracy,MSE,RMSE,MAE,Accuracy,ML
+Which reduces overfitting?,Regularization,Normalization,Encoding,Scaling,Regularization,ML
+Which handles high variance?,Regularization,Scaling,Encoding,Sorting,Regularization,ML
+Which splits dataset?,Train-test split,Clustering,Encoding,Sorting,Train-test split,ML
+Which improves model?,Hyperparameter tuning,Sorting,Searching,Joining,Hyperparameter tuning,ML
+Which learning uses labels?,Supervised,Unsupervised,Reinforcement,Clustering,Supervised,ML
+Which learning uses no labels?,Unsupervised,Supervised,Reinforcement,Regression,Unsupervised,ML
+Which learning uses rewards?,Reinforcement,Supervised,Unsupervised,Classification,Reinforcement,ML
+Which model uses neurons?,Neural Network,Decision Tree,KNN,Naive Bayes,Neural Network,AI
+Which field deals with intelligence?,AI,DBMS,OS,Networking,AI,AI
+Which processes images?,Computer Vision,NLP,Database,System Design,Computer Vision,AI
+Which processes text?,NLP,Computer Vision,Database,System Design,NLP,AI
+Which generates text?,Generative AI,Sorting,Searching,Joining,Generative AI,AI
+Which detects objects?,Computer Vision,Database,OS,Networking,Computer Vision,AI
+Which predicts values?,Regression,Clustering,Classification,Sorting,Regression,ML
+Which database stores big data?,NoSQL,SQL,Excel,Text file,NoSQL,Data
+Which handles large data?,Big Data,Hadoop,Excel,Text file,Big Data,Data
+Which processes big data?,Hadoop,Excel,Word,PowerPoint,Hadoop,Data
+Which uses distributed storage?,HDFS,SQL,Excel,Text file,HDFS,Data
+Which tool for big data?,Spark,Word,Excel,Paint,Spark,Data
+Which cloud service model?,IaaS,HTML,CSS,SQL,IaaS,Cloud
+Which provides platform?,PaaS,HTML,CSS,SQL,PaaS,Cloud
+Which provides software?,SaaS,HTML,CSS,SQL,SaaS,Cloud
+Which cloud provider?,AWS,HTML,CSS,SQL,AWS,Cloud
+Which stores data online?,Cloud storage,Local disk,USB,CD,Cloud storage,Cloud
+Which protects network?,Firewall,Router,Switch,Hub,Firewall,Cyber
+Which encrypts data?,Encryption,Hashing,Sorting,Searching,Encryption,Cyber
+Which attack steals info?,Phishing,DOS,Spoofing,Sniffing,Phishing,Cyber
+Which ensures login safety?,Authentication,Authorization,Encryption,Firewall,Authentication,Cyber
+Which checks access?,Authorization,Authentication,Encryption,Firewall,Authorization,Cyber
+Which hides data?,Encryption,Hashing,Sorting,Searching,Encryption,Cyber
+Which ensures integrity?,Hashing,Encryption,Sorting,Searching,Hashing,Cyber
+Which prevents attacks?,Security system,Sorting,Searching,Joining,Security system,Cyber
+Which monitors threats?,IDS,Router,Switch,Hub,IDS,Cyber
+Which blocks traffic?,Firewall,Switch,Router,Hub,Firewall,Cyber
+Which language for AI?,Python,HTML,CSS,SQL,Python,Programming
+Which handles data analysis?,Pandas,HTML,CSS,SQL,Pandas,Programming
+Which handles arrays?,NumPy,HTML,CSS,SQL,NumPy,Programming
+Which visualizes data?,Matplotlib,HTML,CSS,SQL,Matplotlib,Programming
+Which builds models?,Scikit-learn,HTML,CSS,SQL,Scikit-learn,Programming
+Which deep learning tool?,TensorFlow,HTML,CSS,SQL,TensorFlow,Programming
+Which processes big data fast?,Spark,Excel,Word,Paint,Spark,Data
+Which stores structured data?,SQL,NoSQL,Text file,Image,SQL,Data
+Which stores unstructured data?,NoSQL,SQL,Excel,Text file,NoSQL,Data
+Which organizes data?,Database,File,System,Network,Database,Data
+Which query retrieves data?,SELECT,INSERT,UPDATE,DELETE,SELECT,DBMS
+Which query inserts data?,INSERT,SELECT,UPDATE,DELETE,INSERT,DBMS
+Which query updates data?,UPDATE,SELECT,INSERT,DELETE,UPDATE,DBMS
+Which query deletes data?,DELETE,SELECT,INSERT,UPDATE,DELETE,DBMS
+Which joins tables?,JOIN,SELECT,WHERE,ORDER,JOIN,DBMS
+Which filters data?,WHERE,JOIN,SELECT,ORDER,WHERE,DBMS
+Which sorts data?,ORDER BY,WHERE,JOIN,SELECT,ORDER BY,DBMS
+Which groups data?,GROUP BY,ORDER BY,WHERE,JOIN,GROUP BY,DBMS
+Which ensures scalability?,Cloud computing,Local system,Standalone PC,Notebook,Cloud computing,Cloud
+Which enables remote access?,Cloud,Local disk,USB,CD,Cloud,Cloud

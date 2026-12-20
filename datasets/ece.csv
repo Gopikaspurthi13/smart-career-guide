@@ -1,0 +1,58 @@
+question,option1,option2,option3,option4,answer,topic
+Which device converts analog to digital?,ADC,DAC,Amplifier,Filter,ADC,Electronics
+Which device converts digital to analog?,DAC,ADC,Amplifier,Oscillator,DAC,Electronics
+Ohm's law is V = ?,IR,I/R,R/I,P/I,IR,Basics
+Unit of resistance?,Ohm,Volt,Ampere,Watt,Ohm,Basics
+Which component stores charge?,Capacitor,Resistor,Inductor,Diode,Capacitor,Electronics
+Which component opposes current?,Resistor,Capacitor,Inductor,Diode,Resistor,Electronics
+Which device amplifies signals?,Transistor,Diode,Resistor,Capacitor,Transistor,Electronics
+Which diode allows current in one direction?,PN Junction,Zener,LED,Photo diode,PN Junction,Electronics
+Which diode is used for voltage regulation?,Zener,PN Junction,LED,Schottky,Zener,Electronics
+Unit of frequency?,Hertz,Volt,Ampere,Ohm,Hertz,Basics
+Which signal is continuous?,Analog,Digital,Binary,Pulse,Analog,Signals
+Which signal has discrete values?,Digital,Analog,Sine,Noise,Digital,Signals
+Which device generates signals?,Oscillator,Amplifier,Filter,Rectifier,Oscillator,Electronics
+Rectifier converts?,AC to DC,DC to AC,Signal to noise,Analog to digital,AC to DC,Electronics
+Which filter removes noise?,Low pass,High pass,Band pass,Notch,Low pass,Signals
+Nyquist rate is?,2×signal freq,signal freq/2,signal freq,none,2×signal freq,Communication
+Modulation is?,Signal variation,Amplification,Filtering,Storage,Signal variation,Communication
+Which modulation is digital?,ASK,AM,FM,PM,ASK,Communication
+Which uses frequency variation?,FM,AM,PM,ASK,FM,Communication
+Which uses amplitude variation?,AM,FM,PM,ASK,AM,Communication
+Multiplexer does?,Select one input,Amplify,Filter,Store,Select one input,Digital
+Demultiplexer does?,Distribute signal,Amplify,Store,Convert,Distribute signal,Digital
+Flip-flop stores?,1 bit,8 bit,4 bit,2 bit,1 bit,Digital
+Which is memory element?,Flip-flop,Gate,Resistor,Capacitor,Flip-flop,Digital
+AND gate output is 1 when?,All inputs 1,Any input 1,All 0,None,All inputs 1,Digital
+OR gate output is 1 when?,Any input 1,All inputs 1,All 0,None,Any input 1,Digital
+NOT gate does?,Invert signal,Amplify,Store,Filter,Invert signal,Digital
+Which is universal gate?,NAND,AND,OR,NOT,NAND,Digital
+Which is universal gate?,NOR,AND,OR,XOR,NOR,Digital
+Binary system uses?,0 and 1,1-9,A-Z,Symbols,0 and 1,Digital
+Which converts binary to decimal?,Decoder,Encoder,Adder,Subtractor,Decoder,Digital
+Which converts decimal to binary?,Encoder,Decoder,Adder,Multiplier,Encoder,Digital
+Half adder adds?,2 bits,4 bits,8 bits,1 bit,2 bits,Digital
+Full adder adds?,3 bits,2 bits,4 bits,1 bit,3 bits,Digital
+Which stores program?,Memory,CPU,ALU,Register,Memory,Computing
+ALU does?,Arithmetic operations,Store data,Control,Input,Arithmetic operations,Computing
+CPU stands for?,Central Processing Unit,Control Processing Unit,Central Program Unit,None,Central Processing Unit,Computing
+Which is output device?,Monitor,Keyboard,Mouse,Scanner,Monitor,Computing
+Which is input device?,Keyboard,Printer,Speaker,Monitor,Keyboard,Computing
+Which uses electromagnetic waves?,Wireless,Wire,Coaxial,Fiber,Wireless,Communication
+Bandwidth means?,Range of freq,Speed,Power,Noise,Range of freq,Communication
+Noise affects?,Signal quality,Speed,Power,Voltage,Signal quality,Communication
+Signal attenuation means?,Loss of signal,Gain,Noise removal,Amplification,Loss of signal,Communication
+Antenna is used for?,Transmission,Storage,Processing,Display,Transmission,Communication
+Which law is for voltage division?,Kirchhoff,Ohm,Faraday,None,Kirchhoff,Basics
+Which law is for current?,Kirchhoff,Ohm,Faraday,None,Kirchhoff,Basics
+Transformer works on?,Induction,Resistance,Capacitance,Power,Induction,Electronics
+AC stands for?,Alternating Current,Active Current,Analog Current,None,Alternating Current,Basics
+DC stands for?,Direct Current,Digital Current,Dynamic Current,None,Direct Current,Basics
+Which device stores energy in magnetic field?,Inductor,Capacitor,Resistor,Diode,Inductor,Electronics
+Which converts AC to DC?,Rectifier,Oscillator,Filter,Amplifier,Rectifier,Electronics
+Which converts DC to AC?,Inverter,Rectifier,Amplifier,Filter,Inverter,Electronics
+Which system uses feedback?,Control system,Open loop,Closed loop,Manual,Closed loop,Control Systems
+Which system has no feedback?,Open loop,Closed loop,Control system,Manual,Open loop,Control Systems
+Which device measures voltage?,Voltmeter,Ammeter,Ohmmeter,Wattmeter,Voltmeter,Instrumentation
+Which device measures current?,Ammeter,Voltmeter,Ohmmeter,Wattmeter,Ammeter,Instrumentation
+Which device measures resistance?,Ohmmeter,Voltmeter,Ammeter,Wattmeter,Ohmmeter,Instrumentation

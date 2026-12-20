@@ -1,0 +1,33 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<div class="container">
+
+<h2>🎯 Score: {{ score }}/20</h2>
+
+<div class="section">📈 Level: {{ level }} ({{ percentage }}%)</div>
+<div class="section">💪 Strong: {{ strong }}</div>
+<div class="section">⚠️ Weak: {{ weak }}</div>
+<div class="section">🎯 Focus: {{ focus }}</div>
+
+<hr>
+
+{% for q in results %}
+<div class="question">{{ loop.index }}. {{ q.question }}</div>
+
+<div class="{% if q.user == q.correct %}correct{% else %}wrong{% endif %}">
+Your Answer: {{ q.user }}
+</div>
+
+{% if q.user != q.correct %}
+<div class="correct">Correct: {{ q.correct }}</div>
+{% endif %}
+
+{% endfor %}
+
+<form action="/recommendation" method="post">
+<input type="hidden" name="weak" value="{{ weak }}">
+<input type="hidden" name="stream" value="{{ request.form.stream }}">
+<button>Career Guidance</button>
+</form>
+
+</div>

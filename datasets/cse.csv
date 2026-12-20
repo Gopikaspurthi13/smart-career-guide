@@ -1,0 +1,61 @@
+question,option1,option2,option3,option4,answer,topic
+What is the time complexity of binary search?,O(n),O(log n),O(n log n),O(1),O(log n),DSA
+Which data structure uses FIFO?,Stack,Queue,Tree,Graph,Queue,DSA
+Which data structure uses LIFO?,Queue,Stack,Heap,Graph,Stack,DSA
+Which sorting algorithm is fastest on average?,Bubble,Selection,Merge,Insertion,Merge,DSA
+Which algorithm is used for shortest path?,DFS,BFS,Dijkstra,Prim,Dijkstra,DSA
+Which traversal uses recursion naturally?,BFS,DFS,Level Order,None,DFS,DSA
+Which is not a linear data structure?,Array,Stack,Queue,Tree,Tree,DSA
+Which structure uses priority?,Queue,Stack,Heap,Array,Heap,DSA
+Which is stable sort?,Quick,Heap,Merge,Selection,Merge,DSA
+Which is divide and conquer?,Bubble,Merge,Insertion,Selection,Merge,DSA
+Which language is used for web structure?,CSS,HTML,Python,Java,HTML,Web
+Which styles webpage?,HTML,Python,CSS,C++,CSS,Web
+Which runs in browser?,C++,Python,JavaScript,Java,JavaScript,Web
+Which is backend language?,HTML,CSS,Python,Image,Python,Web
+Which sends request?,Client,Server,Database,None,Client,Web
+Which protocol for web?,FTP,HTTP,SMTP,SSH,HTTP,Web
+Which stores web data?,HTML,Database,CSS,JS,Database,Web
+Which is API?,Interface,Program,Server,Client,Interface,Web
+Which method sends data?,GET,POST,DELETE,PUT,POST,Web
+Which returns data?,POST,PUT,GET,DELETE,GET,Web
+Which keyword defines class?,function,def,class,object,class,OOP
+Which is constructor?,init,main,start,build,init,OOP
+Which supports inheritance?,C,Python,HTML,CSS,Python,OOP
+Which hides data?,Encapsulation,Inheritance,Polymorphism,None,Encapsulation,OOP
+Which is polymorphism?,Many forms,Single form,None,Static,None,Many forms,OOP
+Which creates object?,class,object,new,make,new,OOP
+Which binds data?,Encapsulation,Inheritance,Class,None,Encapsulation,OOP
+Which allows reuse?,Inheritance,Loop,Condition,None,Inheritance,OOP
+Which is abstraction?,Hide details,Show all,None,Loop,Hide details,OOP
+Which is method?,Function in class,Variable,None,Loop,Function in class,OOP
+Which query retrieves data?,INSERT,UPDATE,SELECT,DELETE,SELECT,DBMS
+Which removes data?,DELETE,SELECT,UPDATE,INSERT,DELETE,DBMS
+Which adds data?,INSERT,DELETE,SELECT,UPDATE,INSERT,DBMS
+Which updates data?,UPDATE,SELECT,DELETE,INSERT,UPDATE,DBMS
+Which key unique?,Primary,Foreign,Super,None,Primary,DBMS
+Which joins tables?,JOIN,SELECT,WHERE,ORDER,JOIN,DBMS
+Which filters?,WHERE,JOIN,SELECT,INSERT,WHERE,DBMS
+Which sorts?,ORDER,WHERE,SELECT,JOIN,ORDER,DBMS
+Which groups?,GROUP BY,ORDER,WHERE,JOIN,GROUP BY,DBMS
+Which DB type?,Relational,Flat,None,Random,Relational,DBMS
+Which model learns from data?,AI,ML,DL,None,ML,ML
+Which uses neural networks?,ML,DL,AI,None,DL,ML
+Which splits data?,Train-test,Merge,Join,None,Train-test,ML
+Which avoids overfitting?,Regularization,Loop,Join,None,Regularization,ML
+Which measures accuracy?,Metric,Loop,None,Join,Metric,ML
+Which detects pattern?,ML,Loop,None,Join,ML,ML
+Which type labeled?,Supervised,Unsupervised,Reinforcement,None,Supervised,ML
+Which type no labels?,Unsupervised,Supervised,Reinforcement,None,Unsupervised,ML
+Which uses reward?,Reinforcement,Supervised,None,Loop,Reinforcement,ML
+Which plots graphs?,Matplotlib,NumPy,TensorFlow,None,Matplotlib,ML
+Which protects system?,Firewall,Switch,Hub,None,Firewall,Cyber
+Which encrypts data?,Encryption,Hashing,None,Loop,Encryption,Cyber
+Which attack steals data?,Phishing,DOS,None,Loop,Phishing,Cyber
+Which secures login?,Authentication,Authorization,None,Loop,Authentication,Cyber
+Which monitors traffic?,IDS,CPU,None,Loop,IDS,Cyber
+Which network device?,Router,CPU,None,Loop,Router,Cyber
+Which blocks access?,Firewall,Router,None,Loop,Firewall,Cyber
+Which ensures privacy?,Encryption,Loop,None,Join,Encryption,Cyber
+Which checks identity?,Authentication,Authorization,None,Loop,Authentication,Cyber
+Which prevents attack?,Security,Loop,None,Join,Security,Cyber

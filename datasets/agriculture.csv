@@ -1,0 +1,56 @@
+question,option1,option2,option3,option4,answer,topic
+Which nutrient is most responsible for plant growth?,Nitrogen,Phosphorus,Potassium,Calcium,Nitrogen,Soil Science
+Which nutrient helps root development?,Nitrogen,Phosphorus,Potassium,Sulfur,Phosphorus,Soil Science
+Which nutrient improves disease resistance?,Nitrogen,Phosphorus,Potassium,Iron,Potassium,Soil Science
+Which soil has highest water retention?,Sandy,Clay,Loamy,Silty,Clay,Soil Science
+Which soil is best for agriculture?,Sandy,Clay,Loamy,Gravel,Loamy,Soil Science
+pH below 7 indicates?,Alkaline,Neutral,Acidic,Saline,Acidic,Soil Science
+Which crop is Kharif?,Wheat,Rice,Mustard,Barley,Rice,Cropping
+Which crop is Rabi?,Rice,Maize,Wheat,Cotton,Wheat,Cropping
+Which crop is Zaid?,Rice,Watermelon,Wheat,Barley,Watermelon,Cropping
+Which crop needs more water?,Wheat,Rice,Gram,Mustard,Rice,Cropping
+Which irrigation saves water?,Flood,Sprinkler,Drip,Canal,Drip,Irrigation
+Which irrigation suits uneven land?,Flood,Drip,Sprinkler,Canal,Sprinkler,Irrigation
+Which irrigation is traditional?,Drip,Flood,Sprinkler,Sensor,Flood,Irrigation
+Which water source underground?,River,Lake,Groundwater,Canal,Groundwater,Irrigation
+Which irrigation reduces evaporation?,Drip,Flood,Canal,Sprinkler,Drip,Irrigation
+Which improves soil fertility naturally?,Chemical fertilizer,Compost,Pesticide,Herbicide,Compost,Farming
+Which farming avoids chemicals?,Organic,Modern,Intensive,Commercial,Organic,Farming
+Which farming uses machines?,Traditional,Modern,Organic,None,Modern,Farming
+Which farming increases yield?,Subsistence,Intensive,Organic,None,Intensive,Farming
+Which method rotates crops?,Crop rotation,Mono cropping,Intercropping,None,Crop rotation,Farming
+Which pest control uses chemicals?,Biological,Chemical,Organic,None,Chemical,Pest Control
+Which pest control uses insects?,Chemical,Biological,Mechanical,None,Biological,Pest Control
+Which prevents weeds?,Herbicide,Fertilizer,Pesticide,None,Herbicide,Pest Control
+Which kills insects?,Fungicide,Herbicide,Insecticide,None,Insecticide,Pest Control
+Which controls fungi?,Insecticide,Fungicide,Herbicide,None,Fungicide,Pest Control
+Which tool ploughs land?,Tractor,Plough,Seeder,Harvester,Plough,Equipment
+Which machine harvests crops?,Seeder,Plough,Harvester,Sprayer,Harvester,Equipment
+Which machine sows seeds?,Seeder,Plough,Harvester,Tractor,Seeder,Equipment
+Which machine sprays pesticides?,Sprayer,Seeder,Tractor,None,Sprayer,Equipment
+Which machine levels land?,Leveler,Plough,Seeder,None,Leveler,Equipment
+Which crop is cash crop?,Rice,Wheat,Cotton,Barley,Cotton,Crops
+Which crop is food crop?,Cotton,Sugarcane,Wheat,Tea,Wheat,Crops
+Which crop is fiber crop?,Cotton,Rice,Wheat,Barley,Cotton,Crops
+Which crop is oil crop?,Mustard,Rice,Wheat,Barley,Mustard,Crops
+Which crop is plantation crop?,Tea,Wheat,Rice,Barley,Tea,Crops
+Which gas plants absorb?,Oxygen,Nitrogen,Carbon dioxide,Hydrogen,Carbon dioxide,Plant Science
+Which gas plants release?,Carbon dioxide,Oxygen,Nitrogen,None,Oxygen,Plant Science
+Which process makes food?,Respiration,Photosynthesis,Transpiration,None,Photosynthesis,Plant Science
+Which part absorbs water?,Leaf,Stem,Root,Flower,Root,Plant Science
+Which part makes food?,Root,Leaf,Stem,Flower,Leaf,Plant Science
+Which improves yield genetically?,Hybrid seeds,Organic,None,Manual,Hybrid seeds,Agri Tech
+Which uses sensors?,Traditional farming,Smart farming,None,Manual,Smart farming,Agri Tech
+Which uses drones?,Manual farming,Precision farming,None,Traditional,Precision farming,Agri Tech
+Which detects soil moisture?,Sensor,Plough,None,Seeder,Sensor,Agri Tech
+Which uses data analytics?,Smart farming,None,Manual,Traditional,Smart farming,Agri Tech
+Which stores crops?,Warehouse,Field,None,Canal,Warehouse,Post Harvest
+Which dries crops?,Sun drying,Water,None,Cold storage,Sun drying,Post Harvest
+Which preserves crops?,Cold storage,Sun,None,Air,Cold storage,Post Harvest
+Which reduces loss?,Storage,None,Water,Air,Storage,Post Harvest
+Which transports crops?,Truck,None,Water,Air,Truck,Post Harvest
+Which improves soil structure?,Organic matter,Chemical,None,Water,Organic matter,Soil Science
+Which causes soil erosion?,Wind,Water,Both,None,Both,Soil Science
+Which prevents erosion?,Plant cover,None,Water,Wind,Plant cover,Soil Science
+Which improves irrigation efficiency?,Drip,None,Canal,Water,Drip,Irrigation
+Which reduces fertilizer waste?,Precision farming,None,Manual,Traditional,Precision farming,Agri Tech

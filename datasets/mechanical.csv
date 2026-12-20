@@ -1,0 +1,54 @@
+question,option1,option2,option3,option4,answer,topic
+Hooke's law relates?,Stress and Strain,Force and Velocity,Pressure and Volume,Heat and Work,Stress and Strain,Mechanics
+Unit of force?,Newton,Joule,Watt,Pascal,Newton,Basics
+Unit of pressure?,Pascal,Newton,Joule,Watt,Pascal,Basics
+Work is?,Force × Distance,Force × Time,Mass × Velocity,Power × Time,Force × Distance,Mechanics
+Power is?,Work/Time,Force × Time,Energy × Time,Mass × Velocity,Work/Time,Mechanics
+Which cycle is used in petrol engine?,Otto,Diesel,Rankine,Brayton,Otto,Thermodynamics
+Which cycle is used in diesel engine?,Diesel,Otto,Rankine,Brayton,Diesel,Thermodynamics
+First law of thermodynamics?,Energy conserved,Entropy increases,Heat lost,None,Energy conserved,Thermodynamics
+Second law deals with?,Entropy,Energy,Heat,Work,Entropy,Thermodynamics
+Isothermal process keeps?,Temperature constant,Pressure constant,Volume constant,Energy constant,Temperature constant,Thermodynamics
+Adiabatic process means?,No heat transfer,Constant pressure,Constant volume,Constant temp,No heat transfer,Thermodynamics
+Which device converts heat to work?,Engine,Pump,Compressor,Turbine,Engine,Thermodynamics
+Which machine increases pressure?,Compressor,Engine,Pump,Turbine,Compressor,Thermodynamics
+Which machine moves fluid?,Pump,Engine,Compressor,Turbine,Pump,Fluid Mechanics
+Viscosity is?,Resistance to flow,Pressure,Density,Energy,Resistance to flow,Fluid Mechanics
+Density is?,Mass/Volume,Volume/Mass,Force/Area,Mass×Volume,Mass/Volume,Fluid Mechanics
+Bernoulli equation relates?,Pressure velocity energy,Mass energy heat,Force velocity,None,Pressure velocity energy,Fluid Mechanics
+Laminar flow is?,Smooth flow,Turbulent flow,Random flow,None,Smooth flow,Fluid Mechanics
+Reynolds number determines?,Flow type,Pressure,Velocity,Energy,Flow type,Fluid Mechanics
+Which turbine uses water?,Hydraulic,Gas,Steam,None,Hydraulic,Fluid Mechanics
+Which turbine uses steam?,Steam,Gas,Hydraulic,None,Steam,Thermodynamics
+Which gear is for parallel shafts?,Spur,Bevel,Worm,Helical,Spur,Machine Design
+Which gear is for intersecting shafts?,Bevel,Spur,Worm,Helical,Bevel,Machine Design
+Which gear is for skew shafts?,Worm,Spur,Bevel,Helical,Worm,Machine Design
+Lathe is used for?,Turning,Drilling,Milling,Grinding,Turning,Manufacturing
+Milling is used for?,Cutting,Turning,Drilling,Grinding,Cutting,Manufacturing
+Drilling is used for?,Hole making,Cutting,Turning,Grinding,Hole making,Manufacturing
+Grinding is?,Finishing process,Roughing,Joining,None,Finishing process,Manufacturing
+Welding is?,Joining,Removing,Finishing,Heating,Joining,Manufacturing
+Casting is?,Shaping molten metal,Joining,Finishing,Cutting,Shaping molten metal,Manufacturing
+Forging is?,Shaping by force,Melting,Cutting,Joining,Shaping by force,Manufacturing
+Which material is ductile?,Copper,Glass,Rubber,Wood,Copper,Material Science
+Which is brittle?,Glass,Steel,Rubber,Plastic,Glass,Material Science
+Hardness means?,Resistance to indentation,Elasticity,Plasticity,Toughness,Resistance to indentation,Material Science
+Elasticity means?,Return to shape,Deformation,Breaking,None,Return to shape,Material Science
+Plasticity means?,Permanent deformation,Elastic deformation,No deformation,None,Permanent deformation,Material Science
+Which test measures strength?,Tensile,Impact,Hardness,Fatigue,Tensile,Material Science
+Which test measures toughness?,Impact,Tensile,Hardness,None,Impact,Material Science
+Which law explains motion?,Newton,Hooke,Boyle,None,Newton,Mechanics
+Which force acts downward?,Gravity,Friction,Normal,Tension,Gravity,Mechanics
+Friction opposes?,Motion,Force,Energy,Velocity,Motion,Mechanics
+Torque is?,Rotational force,Linear force,Energy,Work,Rotational force,Mechanics
+Speed is?,Distance/time,Force/time,Work/time,None,Distance/time,Mechanics
+Velocity is?,Speed with direction,Speed only,Distance,None,Speed with direction,Mechanics
+Acceleration is?,Change in velocity,Change in speed,Change in force,None,Change in velocity,Mechanics
+Momentum is?,Mass×velocity,Force×time,Work×time,None,Mass×velocity,Mechanics
+Which device measures pressure?,Manometer,Thermometer,Speedometer,None,Manometer,Instrumentation
+Which measures temperature?,Thermometer,Manometer,Speedometer,None,Thermometer,Instrumentation
+Which measures speed?,Speedometer,Thermometer,Manometer,None,Speedometer,Instrumentation
+Heat transfer modes?,Conduction Convection Radiation,Only conduction,None,None,Conduction Convection Radiation,Thermodynamics
+Conduction occurs in?,Solids,Liquids,Gases,None,Solids,Thermodynamics
+Convection occurs in?,Fluids,Solids,None,None,Fluids,Thermodynamics
+Radiation needs?,No medium,Medium,None,None,No medium,Thermodynamics

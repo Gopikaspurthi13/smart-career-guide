@@ -1,0 +1,58 @@
+question,option1,option2,option3,option4,answer,topic
+Which organ pumps blood?,Liver,Heart,Lungs,Brain,Heart,Physiology
+Which carries oxygen in blood?,Plasma,Platelets,Hemoglobin,WBC,Hemoglobin,Physiology
+Which organ filters blood?,Heart,Liver,Kidney,Lungs,Kidney,Physiology
+Which system controls body?,Digestive,Nervous,Respiratory,Excretory,Nervous,Physiology
+Which organ helps breathing?,Heart,Lungs,Liver,Brain,Lungs,Physiology
+What does ECG measure?,Brain activity,Heart activity,Blood pressure,Temperature,Heart activity,Medical Devices
+What does EEG measure?,Heart,Brain activity,Lungs,Muscles,Brain activity,Medical Devices
+What does X-ray detect?,Soft tissue,Bones,Air,Blood,Bones,Imaging
+Which imaging uses magnets?,X-ray,CT,MRI,Ultrasound,MRI,Imaging
+Which imaging uses sound waves?,MRI,X-ray,Ultrasound,CT,Ultrasound,Imaging
+Which device measures BP?,ECG,Sphygmomanometer,Thermometer,EEG,Sphygmomanometer,Medical Devices
+Which measures temperature?,Thermometer,ECG,EEG,X-ray,Thermometer,Medical Devices
+Which monitors heart rate?,ECG,EEG,X-ray,MRI,ECG,Medical Devices
+Which detects muscle signals?,ECG,EEG,EMG,X-ray,EMG,Medical Devices
+Which scans brain structure?,MRI,ECG,Ultrasound,None,MRI,Imaging
+Which carries nerve signals?,Neuron,Muscle,Blood,None,Neuron,Physiology
+Which cell fights infection?,RBC,WBC,Platelets,None,WBC,Physiology
+Which helps clotting?,RBC,WBC,Platelets,None,Platelets,Physiology
+Which system removes waste?,Respiratory,Nervous,Excretory,Muscular,Excretory,Physiology
+Which helps digestion?,Stomach,Lungs,Heart,Brain,Stomach,Physiology
+Which instrument measures oxygen?,Pulse oximeter,ECG,EEG,None,Pulse oximeter,Medical Devices
+Which imaging uses radiation?,MRI,Ultrasound,X-ray,None,X-ray,Imaging
+Which detects tumors?,MRI,ECG,EEG,None,MRI,Imaging
+Which measures glucose?,Glucometer,ECG,EEG,None,Glucometer,Medical Devices
+Which measures lung capacity?,Spirometer,ECG,EEG,None,Spirometer,Medical Devices
+Which system carries blood?,Nervous,Circulatory,Respiratory,None,Circulatory,Physiology
+Which controls movement?,Muscular,Nervous,Both,None,Both,Physiology
+Which filters air?,Nose,Heart,Liver,None,Nose,Physiology
+Which produces insulin?,Pancreas,Liver,Heart,None,Pancreas,Physiology
+Which organ detoxifies?,Liver,Heart,Kidney,None,Liver,Physiology
+Which detects fractures?,X-ray,MRI,Ultrasound,None,X-ray,Imaging
+Which imaging for soft tissue?,MRI,X-ray,None,CT,MRI,Imaging
+Which imaging is fastest?,CT,MRI,Ultrasound,None,CT,Imaging
+Which device gives shock?,Defibrillator,ECG,None,EEG,Defibrillator,Medical Devices
+Which device supports breathing?,Ventilator,ECG,None,EEG,Ventilator,Medical Devices
+Which records brain waves?,EEG,ECG,None,EMG,EEG,Medical Devices
+Which records heart waves?,ECG,EEG,None,EMG,ECG,Medical Devices
+Which part carries oxygen?,RBC,WBC,None,Platelets,RBC,Physiology
+Which controls hormones?,Endocrine system,Nervous,None,Muscular,Endocrine system,Physiology
+Which produces hormones?,Glands,Muscles,None,Bones,Glands,Physiology
+Which stores urine?,Bladder,Kidney,None,Liver,Bladder,Physiology
+Which part absorbs nutrients?,Intestine,Stomach,None,Liver,Intestine,Physiology
+Which measures hearing?,Audiometer,ECG,None,EEG,Audiometer,Medical Devices
+Which detects vision?,Eye chart,ECG,None,EEG,Eye chart,Medical Devices
+Which uses waves for imaging?,Ultrasound,X-ray,None,CT,Ultrasound,Imaging
+Which imaging shows brain?,MRI,ECG,None,EEG,MRI,Imaging
+Which device used in ICU?,Ventilator,ECG,None,EEG,Ventilator,Medical Devices
+Which maintains heartbeat?,Pacemaker,ECG,None,EEG,Pacemaker,Medical Devices
+Which detects infection?,Blood test,ECG,None,EEG,Blood test,Diagnostics
+Which checks liver function?,LFT,ECG,None,EEG,LFT,Diagnostics
+Which checks kidney function?,KFT,ECG,None,EEG,KFT,Diagnostics
+Which checks sugar?,Blood test,ECG,None,EEG,Blood test,Diagnostics
+Which detects DNA?,PCR,ECG,None,EEG,PCR,Biotech
+Which modifies genes?,CRISPR,ECG,None,EEG,CRISPR,Biotech
+Which grows cells?,Culture,ECG,None,EEG,Culture,Biotech
+Which studies cells?,Cytology,ECG,None,EEG,Cytology,Biotech
+Which studies tissues?,Histology,ECG,None,EEG,Histology,Biotech

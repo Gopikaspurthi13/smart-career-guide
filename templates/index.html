@@ -1,0 +1,25 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<div class="container center">
+
+<h1 style="text-align:center; font-size:36px; font-weight:bold;">
+🌿 Smart Career Guide
+</h1>
+
+<form action="/quiz" method="post">
+
+<input type="text" name="name" placeholder="Enter Name" required>
+
+<input type="text" name="roll" placeholder="Enter Roll Number" required>
+
+<select name="stream">
+{% for s in streams %}
+<option value="{{ s }}">{{ s }}</option>
+{% endfor %}
+</select>
+
+<button>Start Quiz</button>
+
+</form>
+
+</div>
